@@ -1,0 +1,11 @@
+Why PQC Matters
+
+Quantum computers may threaten RSA and ECC in the future.
+
+Key Algorithms
+CRYSTALS-Kyber (encryption)
+CRYSTALS-Dilithium (signatures)
+Falcon (signatures)
+Migration Priorities
+Inventory cryptography usage n- Replace legacy RSA/ECC where needed
+Test hybrid deployments
